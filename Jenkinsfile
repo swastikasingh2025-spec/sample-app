@@ -1,7 +1,10 @@
 pipeline {
     agent any
 
-    stages {
+    tools{
+	nodejs 'nodejs'
+	}
+	stages {
         stage('Build') {
             steps {
                 echo 'Building application...'
