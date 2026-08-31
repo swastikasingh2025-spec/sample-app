@@ -9,7 +9,7 @@ const server = http.createServer((req, res) => {
             <title>My Docker App</title>
         </head>
         <body>
-            <h1>Welcome to Swastika's Docker App!</h1>
+            <h1>Welcome to Swastika's M3 Docker App!</h1>
             <p>This application is running inside a Docker container.</p>
         </body>
         </html>
